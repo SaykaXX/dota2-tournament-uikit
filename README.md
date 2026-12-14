@@ -1,75 +1,27 @@
-# React + TypeScript + Vite
+# Dota 2 Tournament Tracker — UI Kit & FSD App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Учебный пет-проект трекера киберспортивных турниров по Dota 2, разработанный на базе **Vite + React + TypeScript** по методологии **Feature-Sliced Design (FSD)**.
 
-Currently, two official plugins are available:
+## Реализованный стек и требования
+- **Стек:** Vite, React, TypeScript, CSS Modules, `classnames`, `react-router-dom`.
+- **Stateless UI Kit (`src/shared/ui`):**
+  - `Button` — кнопки с вариантами оформления (`primary`, `secondary`, `outline`) и размерами (`sm`, `md`, `lg`).
+  - `Text` — типографика с полиморфным тегом (`h1`–`h3`, `p`, `span`) и стилями (`title`, `subtitle`, `body`, `caption`).
+  - `Input` — текстовое поле и `checkbox` для фильтрации турниров.
+  - `Iframe` — изолированный виджет-информер призового фонда.
+  - `Slider` — виртуализированный слайдер матчей (рендерит только видимое окно элементов с плавной прокруткой).
+- **Архитектура FSD:** `app`, `pages`, `widgets`, `entities`, `shared` (`ui`, `utils`, `api`).
+- **Дополнительно:** переключение тёмной и светлой темы с сохранением в `localStorage`, страница сетки плей-офф Double Elimination (`/playoff`), конфигурация для деплоя на Vercel (`vercel.json`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Запуск проекта локально
 
-## React Compiler
+\`\`\`bash
+npm install
+npm run dev
+\`\`\`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Сборка для продакшена
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+\`\`\`bash
+npm run build
+\`\`\`
