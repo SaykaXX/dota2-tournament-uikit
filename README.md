@@ -1,5 +1,7 @@
 # Dota 2 Tournament Tracker — UI Kit & FSD App
 
+🌐 **Демо проекта (Vercel):** https://dota2-tournament-uikit.vercel.app
+
 Учебный пет-проект трекера киберспортивных турниров по Dota 2, разработанный на базе **Vite + React + TypeScript** по методологии **Feature-Sliced Design (FSD)**.
 
 ## Реализованный стек и требования
