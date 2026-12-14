@@ -1,0 +1,21 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: transform 0.15s, opacity 0.2s, background-color 0.2s;
+}
+.button:active { transform: scale(0.98); }
+.button:disabled { opacity: 0.4; cursor: not-allowed; }
+.primary { background: var(--accent-red); color: #ffffff; }
+.primary:hover:not(:disabled) { background: #c93228; }
+.secondary { background: var(--bg-card); color: var(--text-main); border: 1px solid var(--border); }
+.outline { background: transparent; border: 1px solid var(--accent-red); color: var(--accent-red); }
+.sm { padding: 6px 12px; font-size: 13px; }
+.md { padding: 10px 18px; font-size: 15px; }
+.lg { padding: 14px 24px; font-size: 17px; }
+.fullWidth { width: 100%; }

@@ -1,0 +1,16 @@
+.slider { display: flex; align-items: center; gap: 12px; }
+.viewport { overflow: hidden; position: relative; }
+.track { position: relative; height: 100%; }
+.virtualWindow { display: flex; transition: transform 0.3s ease; }
+.slide { flex-shrink: 0; padding: 0 8px; box-sizing: border-box; }
+.navBtn {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-card);
+  color: var(--text-main);
+  font-weight: 700;
+  cursor: pointer;
+}
+.navBtn:hover:not(:disabled) { background: var(--bg-card-hover); border-color: var(--accent-red); }
+.navBtn:disabled { opacity: 0.35; cursor: not-allowed; }

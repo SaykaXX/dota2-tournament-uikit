@@ -1,0 +1,8 @@
+.text { margin: 0; color: var(--text-main); }
+.title { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; }
+.subtitle { font-size: 19px; line-height: 1.3; }
+.body { font-size: 15px; line-height: 1.5; }
+.caption { font-size: 13px; color: var(--text-muted); }
+.regular { font-weight: 400; }
+.medium { font-weight: 500; }
+.bold { font-weight: 700; }
